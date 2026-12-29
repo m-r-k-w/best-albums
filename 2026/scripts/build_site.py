@@ -59,7 +59,7 @@ def main():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Best Albums of 2026 — Personal Top 100</title>
-  <meta name="description" content="2026年 個人的ベストアルバム100選。Top 10は順位確定・レビュー付き、11〜30位は順不同・代表曲リンク付き、31〜100位はアルファベット順ギャラリー。">
+  <meta name="description" content="2026年 個人的ベストアルバム100選。Top 10は順位確定・レビュー付き、11〜30位は順不同・おすすめ曲リンク付き、31〜100位はアルファベット順ギャラリー。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@ def main():
       <h1 class="hero-title">Best Albums of 2026</h1>
       <p class="hero-lead">2026年の個人的ベストアルバム100枚</p>
       <ul class="hero-list">
-        <li>Top 10まで：順位を確定させてアーティスト／アルバム概略と代表曲リンクを収録</li>
+        <li>Top 10まで：順位を確定させてアーティスト／アルバム概略とおすすめ曲リンクを収録</li>
         <li>Top 11〜30位：順不同の「Top 30圏内」</li>
         <li>Top 31〜100位：ジャケットとタイトルで一覧できるアルファベット順ギャラリー</li>
       </ul>

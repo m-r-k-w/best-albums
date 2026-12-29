@@ -39,7 +39,7 @@ for it in top10:
     lines.append("")
     if it.get("key_track_url"):
         kt = f"『{it['key_track_title']}』" if it.get("key_track_title") else ""
-        lines.append(f"- **代表曲{kt}：** {it['key_track_url']}")
+        lines.append(f"- **おすすめ曲{kt}：** {it['key_track_url']}")
     if it.get("ytm_url"):
         lines.append(f"- **アルバム（YouTube Music）：** {it['ytm_url']}")
     if it.get("note_url"):
@@ -51,7 +51,7 @@ for it in top10:
 lines += [
     "## 11位〜30位（順不同・30位圏内）",
     "",
-    "ここからは順位をつけきれない愛聴盤20枚です。特設ページではジャケット画像・ショート紹介・代表曲リンクをまとめています。",
+    "ここからは順位をつけきれない愛聴盤20枚です。特設ページではジャケット画像・ショート紹介・おすすめ曲リンクをまとめています。",
     "",
 ]
 for it in top30:
