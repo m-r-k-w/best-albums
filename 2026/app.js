@@ -37,8 +37,8 @@
         const actions = [];
         if (it.key_track_url) {
           const label = it.key_track_title
-            ? `▶ 代表曲『${esc(it.key_track_title)}』`
-            : "▶ 代表曲を聴く (YouTube)";
+            ? `▶ おすすめ曲『${esc(it.key_track_title)}』`
+            : "▶ YouTubeで聴く";
           actions.push(
             `<a class="btn btn-primary" href="${esc(it.key_track_url)}" target="_blank" rel="noopener noreferrer">${label}</a>`
           );

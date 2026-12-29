@@ -20,7 +20,7 @@
 
 オランダの作曲家シメオン・テン・ホルト（Simeon ten Holt）が遺したミニマル・ミュージックの傑作『Canto Ostinato』を、大編成アンサンブル用にリアレンジしたスタジオ録音作品。反復するモチーフがゆるやかに揺らぎながら空間を広げていく、荘厳かつ親密な響きが魅力です。
 
-- **代表曲『Sections 1-16』：** https://www.youtube.com/watch?v=68KGjXfbqdY
+- **おすすめ曲『Sections 1-16』：** https://www.youtube.com/watch?v=68KGjXfbqdY
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_pAxPr93VdGq
 - **個別レビュー記事：** https://note.com/breathe_music/n/n5e319ba2c75a
 
@@ -33,7 +33,7 @@
 
 前作から約2年2ヶ月ぶり、通算4枚目となるフルアルバム。日本武道館公演やフジロック出演を経た節目の1枚で、「一瞬」「言伝」「Everyday」「帰り道」などのタイアップ曲を含む全9曲を収録。過剰な装飾を削ぎ落とし、生演奏の瑞々しさと普遍的なメロディを真っ直ぐに響かせた作品です。
 
-- **代表曲『どれくらい』：** https://www.youtube.com/watch?v=34fxqzAF52k
+- **おすすめ曲『どれくらい』：** https://www.youtube.com/watch?v=34fxqzAF52k
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_lGM9J96cTVm
 
 ---
@@ -45,7 +45,7 @@
 
 前作『A Life』（2024年）に続く5枚目のスタジオ・アルバム。ツアー先でラップトップとピアノのみで書き溜めたスケッチをスタジオで拡張して生まれた全13曲を収録し、本人が水彩で描いたアートワークとともに音と視覚が呼応する世界を描き出しています。
 
-- **代表曲『Closer (feat. Shallou)』：** https://youtu.be/lIghROnr2KM
+- **おすすめ曲『Closer (feat. Shallou)』：** https://youtu.be/lIghROnr2KM
 - **アルバム（YouTube Music）：** https://music.youtube.com/playlist?list=OLAK5uy_mffivBqEs17mwj12tbdkiM_bEKkQqI9CA
 - **個別レビュー記事：** https://note.com/breathe_music/n/n1d859daf1208
 
@@ -58,7 +58,7 @@
 
 通算5枚目のスタジオ・アルバム（全13曲・約37分）。2024年に突然亡くなった姉 Jessie への追悼として短い集中した期間に書き上げられました。従来のインディー・ポップ的な厚みを手放し、より削ぎ落としたフォーク寄りの音像で、言葉になりきらない感情を静かにそのまま閉じ込めた1枚です。
 
-- **代表曲『Where Did You Go』：** https://www.youtube.com/watch?v=i9PD7JgtXIs
+- **おすすめ曲『Where Did You Go』：** https://www.youtube.com/watch?v=i9PD7JgtXIs
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_248VuYlBRBc
 - **個別レビュー記事：** https://note.com/breathe_music/n/n582a8cae03a8?app_launch=false
 
@@ -71,7 +71,7 @@
 
 セルフタイトルとしては4作目となるスタジオ・アルバム。My Bloody Valentine や Trent Reznor との仕事で知られる Sonny DiPerri をプロデューサー兼ミックス・エンジニアに迎え、Turnstile の Brendan Yates、Rainer Maria の Caithlin De Marrais、シューゲイズ新鋭の Wisp がゲスト参加。静かな緊張感に新たな色彩が差し込む、再結成後の到達点ともいえる作品です。
 
-- **代表曲『Bad Moons』：** https://www.youtube.com/watch?v=iQYXy_czQVg
+- **おすすめ曲『Bad Moons』：** https://www.youtube.com/watch?v=iQYXy_czQVg
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_RpTFvGtMiMq
 - **個別レビュー記事：** https://note.com/breathe_music/n/n6db89613c7d2?app_launch=false
 
@@ -84,7 +84,7 @@
 
 2021年のデビュー作に続く2ndアルバム。香港の工業地区にあるバンド自身のスタジオでレコーディングされ、ミックスとマスタリングは Kurt Feldman（Winter Station）が担当。浮遊感あるメロディと重層的なギターがさらに磨き上げられた1枚です。
 
-- **代表曲『Faux Sweetness』：** https://www.youtube.com/watch?v=ti3TZhv-P2c
+- **おすすめ曲『Faux Sweetness』：** https://www.youtube.com/watch?v=ti3TZhv-P2c
 - **アルバム（YouTube Music）：** https://music.youtube.com/playlist?list=OLAK5uy_lcPpjrDT0h4_9MyHYnitpKN8-V9LEmCUI
 - **個別レビュー記事：** https://note.com/breathe_music/n/n8957fd6ecab5
 
@@ -97,7 +97,7 @@
 
 2026年4月に発表されたアルバム。柔らかなアコースティックと電子音が溶け合うローファイで瞑想的な音像のなかに、内省的なリリックやノスタルジックなグルーヴ、イタリア文化へのさりげない目配せが漂う親密なベッドルーム・ポップ作品です。
 
-- **代表曲『BACI』：** https://www.youtube.com/watch?v=dTxNOjws8eU
+- **おすすめ曲『BACI』：** https://www.youtube.com/watch?v=dTxNOjws8eU
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_JO35y5FxPMS
 - **個別レビュー記事：** https://note.com/breathe_music/n/nbd9963833c43
 
@@ -110,7 +110,7 @@
 
 高い評価を得た2025年のデビュー作『Ticking Haze』に続く2ndアルバム。きらめくギター・ワークと柔らかな歌声が織りなす開放感あふれるサウンドが、前作からさらに洗練された仕上がりです。
 
-- **代表曲『Under the Rainbow』：** https://www.youtube.com/watch?v=VTejw-rkc2k
+- **おすすめ曲『Under the Rainbow』：** https://www.youtube.com/watch?v=VTejw-rkc2k
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_4FqDboU3RRw
 - **個別レビュー記事：** https://note.com/breathe_music/n/n0f8a8b9144b0
 
@@ -123,7 +123,7 @@
 
 ジェイムズ・ジョイスの短編『死者たち』にインスパイアされたデビューEP。夜の暗がりや隠された欲望、胸の奥に残る記憶をモチーフに、緊張感あるエレクトロ・ポップへと昇華した印象的な作品です。
 
-- **代表曲『Mindblowing』：** https://www.youtube.com/watch?v=zeRXL9VVFNg
+- **おすすめ曲『Mindblowing』：** https://www.youtube.com/watch?v=zeRXL9VVFNg
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_ISfSoeDJV5i
 - **個別レビュー記事：** https://note.com/breathe_music/n/n281d21803acf?app_launch=false
 
@@ -136,14 +136,14 @@
 
 ブリキレコーズからリリースされた1stフルアルバム。オープニングの「ドップラー」から表題曲「友達がいました」、終曲まで、複雑に展開するバンドサウンドと鮮やかなメロディラインが高次元で融合した、2026年の国内インディーを象徴する1枚です。
 
-- **代表曲『ドップラー』：** https://www.youtube.com/watch?v=WmCb-hvDqNo
+- **おすすめ曲『ドップラー』：** https://www.youtube.com/watch?v=WmCb-hvDqNo
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_UHeUiFHoL5v
 
 ---
 
 ## 11位〜30位（順不同・30位圏内）
 
-ここからは順位をつけきれない愛聴盤20枚です。特設ページではジャケット画像・ショート紹介・代表曲リンクをまとめています。
+ここからは順位をつけきれない愛聴盤20枚です。特設ページではジャケット画像・ショート紹介・おすすめ曲リンクをまとめています。
 
 - Ashe『The Girl Of Your Dreams』
 - Sparkler『Glidewinder』
