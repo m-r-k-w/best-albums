@@ -16,9 +16,9 @@
 ### 1位：Metropolis Ensemble, Erik Hall, Sandbox Percussion『Canto Ostinato』
 - 2026-04-03 (Western Vinyl) / Minimal Music / Contemporary Classical / Percussion
 
-ニューヨークを拠点に先進的な現代音楽を発信する室内楽団のメトロポリス・アンサンブル（Metropolis Ensemble）、マルチインストゥルメンタリスト（複数の楽器を演奏できる音楽家）のエリック・ホール（Erik Hall）、そしてグラミー賞ノミネート経験を持つ打楽器四重奏団のサンドボックス・パーカッション（Sandbox Percussion）による豪華なコラボレーション作品。
+ニューヨークを拠点に先進的な現代音楽を発信する室内楽団 Metropolis Ensemble、マルチインストゥルメンタリストの Erik Hall、グラミー賞ノミネート経験を持つ打楽器四重奏団 Sandbox Percussion によるコラボレーションです。
 
-本作は、オランダの作曲家シメオン・テン・ホルト（Simeon ten Holt）が遺したミニマル・ミュージック（音の最小限のパターンを繰り返して変化させていく音楽）の傑作『Canto Ostinato』を、大編成のアンサンブル用にリアレンジしたスタジオ録音アルバムである。
+オランダの作曲家シメオン・テン・ホルト（Simeon ten Holt）が遺したミニマル・ミュージックの傑作『Canto Ostinato』を、大編成アンサンブル用にリアレンジしたスタジオ録音作品。反復するモチーフがゆるやかに揺らぎながら空間を広げていく、荘厳かつ親密な響きが魅力です。
 
 - **代表曲『Sections 1-16』：** https://www.youtube.com/watch?v=68KGjXfbqdY
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_pAxPr93VdGq
@@ -29,7 +29,7 @@
 ### 2位：Bialystocks『Savanna』
 - 2026年12月16日 / Indie Pop / Jazz Pop / Singer-Songwriter
 
-甫木元空（Vo / 映画監督）と菊池剛（Key）による日本の音楽プロジェクト、Bialystocks。ポップスを軸にジャズや室内楽的アレンジ、映像的な構築美を自在に横断する表現力で高い評価を集めています。
+甫木元空（Vo / 映画監督）と菊池剛（Key）による日本の音楽プロジェクト。ポップスを軸にジャズや室内楽的アレンジ、映像的な構築美を自在に横断する表現力で高い評価を集めています。
 
 前作から約2年2ヶ月ぶり、通算4枚目となるフルアルバム。日本武道館公演やフジロック出演を経た節目の1枚で、「一瞬」「言伝」「Everyday」「帰り道」などのタイアップ曲を含む全9曲を収録。過剰な装飾を削ぎ落とし、生演奏の瑞々しさと普遍的なメロディを真っ直ぐに響かせた作品です。
 
@@ -41,9 +41,9 @@
 ### 3位：Christian Löffler『Until We Meet Again』
 - 2026年1月23日（Ki Records） / Ambient Electronic / Melancholic House
 
-グライフスヴァルト（ドイツ北東部）出身のプロデューサー・ビジュアルアーティスト、Christian Löffler。 バルト海沿岸の自然の中で育ち、グライフスヴァルト大学で視覚芸術を学んだのち、電子音楽の制作を独学で習得。 2012年のデビューアルバム「A Forest」でシーンに登場し、アンビエント・ミニマルテクノ・ハウスが交差するメランコリックなサウンドで国際的な評価を確立してきた。
+ドイツ北東部グライフスヴァルト出身のプロデューサー・ビジュアルアーティスト。バルト海沿岸で育ち、大学で視覚芸術を学んだのち電子音楽を独学で習得。2012年のデビュー作『A Forest』以降、自身のレーベル Ki Records を拠点に、アンビエント・ミニマルテクノ・ハウスが交差するメランコリックなサウンドで国際的な評価を確立してきました。
 
-自身のレーベルKi Recordsを共同設立し、全作品をそこからリリース。 商業的な圧力とは距離を置き、視覚芸術と音楽の双方で完全な自律性を保ち続けている。 本作のアートワークはすべてLöffler自身が水彩で描いた。音と絵が照らし合う360°の体験——「視覚的なコンセプトが音楽の雰囲気を規定することもある」というのが彼の制作哲学だ。 本作は前作「A Life」（2024年）以来の最新スタジオアルバムにして5枚目。ツアー先でラップトップとピアノのみで書き溜めたスケッチを、後にスタジオで拡張するというプロセスで生まれた13曲だ。
+前作『A Life』（2024年）に続く5枚目のスタジオ・アルバム。ツアー先でラップトップとピアノのみで書き溜めたスケッチをスタジオで拡張して生まれた全13曲を収録し、本人が水彩で描いたアートワークとともに音と視覚が呼応する世界を描き出しています。
 
 - **代表曲『Closer (feat. Shallou)』：** https://youtu.be/lIghROnr2KM
 - **アルバム（YouTube Music）：** https://music.youtube.com/playlist?list=OLAK5uy_mffivBqEs17mwj12tbdkiM_bEKkQqI9CA
@@ -54,9 +54,9 @@
 ### 4位：Liz Lawrence『Vespers』
 - 2026年6月5日 (レーベル未確認) / Folk / Singer-Songwriter / Indie Folk
 
-Liz Lawrenceは、イギリスのシンガーソングライターである。 The Guardianのインタビューでは、2024年に姉Jessieを突然亡くした後、音楽へ戻っていく過程と『Vespers』の制作背景が語られている。
+イギリス・ストラトフォード＝アポン＝エイヴォン出身、バーミンガム近郊で育ったシンガーソングライター／マルチインストゥルメンタリスト／プロデューサー。Bombay Bicycle Club のツアーメンバーやエレクトロ・ポップ・デュオ Cash+David での活動を経て、セルフプロデュースによるソロ作『Pity Party』（2019年）、『The Avalanche』（2021年）、『Peanuts』（2024年）と着実に評価を高め、インディー・ポップからフォーク、アート・ポップまで自在に行き来する表現力で知られています。
 
-『Vespers』は、The Guardianの記事で2026年6月5日リリースと紹介されている。 YouTube Music上では2026年作、13曲入り、約37分のアルバムとして公開されている。 同記事によれば、本作は姉への追悼として、短い集中した期間に書かれた作品である。 以前のインディーポップ的な作風から離れ、より削ぎ落としたフォーク寄りの音に向かったことも説明されている。 そのため本作は、悲しみを劇的に装飾するのではなく、言葉が尽きない状態をそのまま音にしたアルバムである。
+通算5枚目のスタジオ・アルバム（全13曲・約37分）。2024年に突然亡くなった姉 Jessie への追悼として短い集中した期間に書き上げられました。従来のインディー・ポップ的な厚みを手放し、より削ぎ落としたフォーク寄りの音像で、言葉になりきらない感情を静かにそのまま閉じ込めた1枚です。
 
 - **代表曲『Where Did You Go』：** https://www.youtube.com/watch?v=i9PD7JgtXIs
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_248VuYlBRBc
@@ -67,9 +67,9 @@ Liz Lawrenceは、イギリスのシンガーソングライターである。 T
 ### 5位：American Football『American Football (LP4)』
 - 2026年5月1日 (Polyvinyl Record Co.) （※1） / Midwest Emo / Math Rock / Post-Rock
 
-American Footballは、Mike Kinsella、Nate Kinsella、Steve Holmes、Steve Lamosによるバンドである。 1999年のセルフタイトル作から続く歩みの中で、『American Football (LP4)』は4作目のセルフタイトル・アルバムとして発表された。
+1997年にアメリカ・イリノイ州アーバナで結成された、ミッドウェスト・エモ／マスロックの金字塔バンド。メンバーは Mike Kinsella、Nate Kinsella、Steve Holmes、Steve Lamos の4人。1999年の1stアルバムで伝説的な評価を確立し、2014年の再結成以降も繊細なアルペジオと変拍子、静謐な歌心で世界中のインディー・シーンに影響を与え続けています。
 
-公式ライナーノーツは、本作を再結成後の歩みをさらに進める作品と位置づけている。 制作には、My Bloody ValentineやTrent Reznorとの仕事で知られるSonny DiPerriがプロデューサー兼ミックス・エンジニアとして参加した。 ゲストには、Turnstileのフロントマンとして知られるBrendan Yates、Rainer Mariaのボーカル／ベースとして知られるCaithlin De Marrais、シューゲイズ・アーティストのWispことNatalie Luが名を連ねる。 それぞれの声は主役を奪わず、バンドの静かな緊張へ別の色を差し込んでいる。
+セルフタイトルとしては4作目となるスタジオ・アルバム。My Bloody Valentine や Trent Reznor との仕事で知られる Sonny DiPerri をプロデューサー兼ミックス・エンジニアに迎え、Turnstile の Brendan Yates、Rainer Maria の Caithlin De Marrais、シューゲイズ新鋭の Wisp がゲスト参加。静かな緊張感に新たな色彩が差し込む、再結成後の到達点ともいえる作品です。
 
 - **代表曲『Bad Moons』：** https://www.youtube.com/watch?v=iQYXy_czQVg
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_RpTFvGtMiMq
@@ -80,9 +80,9 @@ American Footballは、Mike Kinsella、Nate Kinsella、Steve Holmes、Steve Lamo
 ### 6位：Lucid Express『Instant Comfort』
 - 2026年2月20日（Kanine Records） / Shoegaze / Dream Pop
 
-Lucid Express（ルシッド・エクスプレス）は、香港を拠点とする5人組シューゲイズ・バンドである。Kim Ho（ボーカル・シンセ）、Andy と Sky（ギター）、Samuel（ベース）、Wai（ドラム）で構成される。
+香港を拠点とする5人組シューゲイズ／ドリーム・ポップ・バンド。メンバーは Kim Ho（Vo・Synth）、Andy（Gt）、Sky（Gt）、Samuel（Ba）、Wai（Dr）。2014年冬、雨傘運動直前の政情不安のなかで前身バンド「Thud」として結成され、2021年に現バンド名へ改称してデビュー作をリリース。深夜のスタジオ練習を原点とする幻想的な轟音サウンドで国際的な注目を集めています。
 
-バンドは傘下運動（Umbrella Movement）直前の政情不安の中、2014年の冬に「Thud」として結成。深夜0時から4時にかけての練習がバンドの原点となり、その時間帯が音楽のムードを形成していった。2021年に現バンド名に改称し、同年デビューアルバムをリリース。香港のライジング・インディー・アクトとして国際的な注目を集めた。 本作『Instant Comfort』はその続編となる2作目。香港の工業地区にあるバンド自身のスタジオでレコーディングされ、ミックス・マスタリングは Kurt Feldman（Winter Station）が担当している。
+2021年のデビュー作に続く2ndアルバム。香港の工業地区にあるバンド自身のスタジオでレコーディングされ、ミックスとマスタリングは Kurt Feldman（Winter Station）が担当。浮遊感あるメロディと重層的なギターがさらに磨き上げられた1枚です。
 
 - **代表曲『Faux Sweetness』：** https://www.youtube.com/watch?v=ti3TZhv-P2c
 - **アルバム（YouTube Music）：** https://music.youtube.com/playlist?list=OLAK5uy_lcPpjrDT0h4_9MyHYnitpKN8-V9LEmCUI
@@ -93,9 +93,9 @@ Lucid Express（ルシッド・エクスプレス）は、香港を拠点とす�
 ### 7位：Aaron Joseph Russo『CRUD』
 - 2026-04-17 (No Stress Records) （※1） / Indie Pop / Bedroom Pop
 
-オーストラリア・メルボルンを拠点に活動するシンガーソングライター、アーロン・ジョセフ・ルッソ（Aaron Joseph Russo）。
+オーストラリア・メルボルンを拠点に活動するインディペンデントのシンガーソングライター／プロデューサー／マルチインストゥルメンタリスト。作詞作曲から演奏・ミキシングまでDIYで手掛け、『Lasagne』（2021年）や Last Dinosaurs の Lachlan Caskey とのコラボなどでベッドルーム・ポップ〜ローファイ・インディー界隈に根強いファンを築いています。
 
-本作『CRUD』は、2026年4月に発表されたアルバムである。 本人のBandcampでは、Alternative、Bedroom、Lo-Fi、Psychedelic、Singer-Songwriterのタグが付けられている。
+2026年4月に発表されたアルバム。柔らかなアコースティックと電子音が溶け合うローファイで瞑想的な音像のなかに、内省的なリリックやノスタルジックなグルーヴ、イタリア文化へのさりげない目配せが漂う親密なベッドルーム・ポップ作品です。
 
 - **代表曲『BACI』：** https://www.youtube.com/watch?v=dTxNOjws8eU
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_JO35y5FxPMS
@@ -106,9 +106,9 @@ Lucid Express（ルシッド・エクスプレス）は、香港を拠点とす�
 ### 8位：Shapes Like People『Under the Rainbow』
 - 2026-04-17 (Jangleshop Records / Subjangle) / Jangle Pop / Dream Pop
 
-イギリスのウィルトシャー州ダウントン村を拠点に活動する、カール・マン（Carl Mann）とキャット・マン（Kat Mann）の夫婦によるインディーポップ・デュオ、シェイプス・ライク・ピープル（Shapes Like People）。
+イギリス・ウィルトシャー州ダウントン村を拠点に活動する、Carl Mann と Kat Mann の夫婦によるインディー・ポップ・デュオ。Carl がマルチ奏者兼プロデューサーとしてギター・ベース・キーボードの演奏からミキシング、マスタリングまでほぼ一人で手掛け、瑞々しいジャングル・ポップ〜ドリーム・ポップを制作しています。
 
-本作『Under the Rainbow』は、高い評価を得た2025年のデビュー作『Ticking Haze』に続く、彼らにとってセカンドアルバムである。 夫のカールがマルチ奏者（複数の楽器をこなす演奏家）およびプロデューサーとして、ギター、ベース、キーボードなどの演奏からミキシング、マスタリングまでをほぼ一人で手掛けている。
+高い評価を得た2025年のデビュー作『Ticking Haze』に続く2ndアルバム。きらめくギター・ワークと柔らかな歌声が織りなす開放感あふれるサウンドが、前作からさらに洗練された仕上がりです。
 
 - **代表曲『Under the Rainbow』：** https://www.youtube.com/watch?v=VTejw-rkc2k
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_4FqDboU3RRw
@@ -119,9 +119,9 @@ Lucid Express（ルシッド・エクスプレス）は、香港を拠点とす�
 ### 9位：Krizia『The Deads』
 - 2026年 / エレクトロ・ポップ / アルト・ポップ / ダーク・ポップ
 
-イタリア出身のシンガーソングライター、Krizia。 80年代〜90年代のシンセ・ポップやトリップホップの影を宿し、アンダーグラウンドなエレクトロニック・サウンドで独自の位置を占めている。
+イタリア出身のシンガーソングライター／エレクトロニック・アーティスト。80〜90年代のシンセ・ポップやトリップ・ホップの影を宿したアンダーグラウンドな質感と、ダークで妖艶なメロディセンスで独自の位置を築いています。
 
-本作『The Deads』は、ジェイムズ・ジョイスの短編『死者たち』にインスパイアされ、夜の暗がりや隠された欲望、心の中の記憶（The Deads）を主題に描いたデビューEPである。
+ジェイムズ・ジョイスの短編『死者たち』にインスパイアされたデビューEP。夜の暗がりや隠された欲望、胸の奥に残る記憶をモチーフに、緊張感あるエレクトロ・ポップへと昇華した印象的な作品です。
 
 - **代表曲『Mindblowing』：** https://www.youtube.com/watch?v=zeRXL9VVFNg
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_ISfSoeDJV5i
@@ -132,9 +132,9 @@ Lucid Express（ルシッド・エクスプレス）は、香港を拠点とす�
 ### 10位：Trooper Salute『友達がいました』
 - 2026年6月17日 / Symphonic Indie Rock / Math Rock
 
-名古屋発のシンフォニック・インディーロックバンド、Trooper Salute（トルーパースルーテ）。変拍子やマスロック的な構築美と、疾走するキーボード、キャッチーな歌心を兼ね備えたサウンドで注目を集める気鋭のバンドです。
+名古屋発のシンフォニック・インディーロック・バンド（トルーパースルーテ）。変拍子やマスロック的な構築美と、疾走するキーボード、キャッチーな歌心を兼ね備えたアンサンブルで注目を集める気鋭のグループです。
 
-ブリキレコーズからリリースされた1stフルアルバム。オープニングの「ドップラー」から表題曲「友達がいました」、終曲まで、複雑に展開するアンサンブルと鮮やかなメロディラインが高次元で融合した、2026年の国内インディーを象徴する1枚です。
+ブリキレコーズからリリースされた1stフルアルバム。オープニングの「ドップラー」から表題曲「友達がいました」、終曲まで、複雑に展開するバンドサウンドと鮮やかなメロディラインが高次元で融合した、2026年の国内インディーを象徴する1枚です。
 
 - **代表曲『ドップラー』：** https://www.youtube.com/watch?v=WmCb-hvDqNo
 - **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_UHeUiFHoL5v
