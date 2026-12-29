@@ -46,7 +46,7 @@
 前作『A Life』（2024年）に続く5枚目のスタジオ・アルバム。ツアー先でラップトップとピアノのみで書き溜めたスケッチをスタジオで拡張して生まれた全13曲を収録し、本人が水彩で描いたアートワークとともに音と視覚が呼応する世界を描き出しています。
 
 - **おすすめ曲『Closer (feat. Shallou)』：** https://youtu.be/lIghROnr2KM
-- **アルバム（YouTube Music）：** https://music.youtube.com/playlist?list=OLAK5uy_mffivBqEs17mwj12tbdkiM_bEKkQqI9CA
+- **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_HCkaUuGbKgO
 - **個別レビュー記事：** https://note.com/breathe_music/n/n1d859daf1208
 
 ---
@@ -85,7 +85,7 @@
 2021年のデビュー作に続く2ndアルバム。香港の工業地区にあるバンド自身のスタジオでレコーディングされ、ミックスとマスタリングは Kurt Feldman（Winter Station）が担当。浮遊感あるメロディと重層的なギターがさらに磨き上げられた1枚です。
 
 - **おすすめ曲『Faux Sweetness』：** https://www.youtube.com/watch?v=ti3TZhv-P2c
-- **アルバム（YouTube Music）：** https://music.youtube.com/playlist?list=OLAK5uy_lcPpjrDT0h4_9MyHYnitpKN8-V9LEmCUI
+- **アルバム（YouTube Music）：** https://music.youtube.com/browse/MPREb_dVXnPAVNps7
 - **個別レビュー記事：** https://note.com/breathe_music/n/n8957fd6ecab5
 
 ---
