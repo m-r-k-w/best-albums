@@ -72,9 +72,9 @@ def main():
       <h1 class="hero-title">Best Albums of 2026</h1>
       <p class="hero-lead">2026年の個人的ベストアルバム100枚</p>
       <ul class="hero-list">
-        <li>Top 10まで：順位を確定させてアーティスト／アルバム概略とおすすめ曲リンクを収録</li>
-        <li>Top 11〜30位：順不同の「Top 30圏内」</li>
-        <li>Top 31〜100位：ジャケットとタイトルで一覧できるアルファベット順ギャラリー</li>
+        <li>Top 10まで：アーティスト／アルバムの概要とおすすめ曲リンク</li>
+        <li>Top 11〜30位：Top 30圏内（順不同）</li>
+        <li>Top 31〜100位：Top 100圏内（順不同）</li>
       </ul>
     </div>
   </header>
