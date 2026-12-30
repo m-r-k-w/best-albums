@@ -26,7 +26,6 @@ def main():
                 "key_track_title": it["key_track_title"],
                 "key_track_url": it["key_track_url"],
                 "ytm_url": it["ytm_url"],
-                "note_url": it["note_url"],
                 "cover": it["cover"],
             })
         elif it["tier"] == "top30":

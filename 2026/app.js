@@ -48,11 +48,6 @@
             `<a class="btn" href="${esc(it.ytm_url)}" target="_blank" rel="noopener noreferrer">YouTube Music</a>`
           );
         }
-        if (it.note_url) {
-          actions.push(
-            `<a class="btn btn-subtle" href="${esc(it.note_url)}" target="_blank" rel="noopener noreferrer">note 個別記事 ↗</a>`
-          );
-        }
 
         return `
         <article class="top10-card" id="rank-${it.rank}">
